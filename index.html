@@ -79,7 +79,7 @@ body{
 @keyframes glowPulse{from{opacity:.25}to{opacity:.6}}
 
 /* ---------- layout ---------- */
-.wrap{max-width:430px;margin:0 auto;padding:22px 18px calc(24px + env(safe-area-inset-bottom));position:relative}
+.wrap{max-width:430px;margin:0 auto;padding:26px 18px calc(24px + env(safe-area-inset-bottom));position:relative}
 
 /* ---------- hero ---------- */
 .hero{text-align:center}
@@ -90,7 +90,7 @@ body{
 .chip b{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(37,230,255,.6);animation:pulse 2.4s ease-out infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,230,255,.55)}70%{box-shadow:0 0 0 7px rgba(37,230,255,0)}100%{box-shadow:0 0 0 0 rgba(37,230,255,0)}}
 
-.avatar{position:relative;width:88px;height:88px;margin:4px auto 0;
+.avatar{position:relative;width:96px;height:96px;margin:4px auto 0;
   animation:pop .7s cubic-bezier(.2,.8,.25,1) both}
 .avatar .ring{position:absolute;inset:-2.5px;border-radius:50%;
   background:conic-gradient(from 140deg,var(--cyan),#0f6f88 32%,var(--red) 62%,#7a1730 84%,var(--cyan));
@@ -131,7 +131,7 @@ h1 span{font-family:'PlexAr',sans-serif;font-weight:600;color:var(--cyan);text-s
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 /* ---------- 3D cards ---------- */
-.links{display:flex;flex-direction:column;gap:7px;margin-top:10px}
+.links{display:flex;flex-direction:column;gap:10px;margin-top:10px}
 .card{position:relative;display:flex;align-items:center;gap:13px;
   padding:6px 10px 6px 9px;border-radius:16px;text-decoration:none;color:inherit;
   background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.02));
@@ -196,18 +196,18 @@ h1 span{font-family:'PlexAr',sans-serif;font-weight:600;color:var(--cyan);text-s
 .card.is-active .go{background:var(--c);color:var(--ico2);transform:translateZ(23px) translateX(-2px)}
 
 /* ---------- mini contact row + stamp ---------- */
-.mini{display:flex;justify-content:center;gap:10px;margin-top:8px}
+.mini{display:flex;justify-content:center;gap:10px;margin-top:12px}
 .mini a{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#9fb0c6;
   background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);
   transition:color .2s ease,border-color .2s ease,transform .2s ease,background .2s ease}
 .mini a svg{width:16px;height:16px}
 .mini a:hover,.mini a:focus-visible{color:#eaf6ff;border-color:rgba(37,230,255,.5);
   background:rgba(37,230,255,.10);transform:translateY(-1px)}
-.stamp{margin:6px 0 0;text-align:center;color:#5f6b80;font-size:10px;letter-spacing:.2px;
+.stamp{margin:8px 0 0;text-align:center;color:#5f6b80;font-size:10px;letter-spacing:.2px;
   animation:fade .6s ease .5s both}
 
 /* ---------- footer ---------- */
-footer{margin-top:12px;text-align:center;color:var(--dim);font-size:11.5px;letter-spacing:.2px;
+footer{margin-top:14px;text-align:center;color:var(--dim);font-size:11.5px;letter-spacing:.2px;
   display:flex;align-items:center;justify-content:center;gap:8px;animation:fade .6s ease .6s both}
 footer b{width:4px;height:4px;background:var(--cyan);border-radius:1px;opacity:.9}
 .tw{position:relative;display:inline-block;flex:none}
@@ -277,13 +277,13 @@ footer b{width:4px;height:4px;background:var(--cyan);border-radius:1px;opacity:.
     <a class="card" style="--i:4;--c:#e8edf6;--ico:#04050a;--ico2:#04050a;--tile:linear-gradient(145deg,#ffffff,#dfe4ec);--glow:rgba(255,255,255,.09);--edge:rgba(255,255,255,.4);--bord:rgba(255,255,255,.11);--spot:rgba(255,255,255,.13);--edgeHi:rgba(255,255,255,.8)" href="https://x.com/aiwithhasan7" target="_blank" rel="noopener me" aria-label="إكس — @aiwithhasan7">
       <span class="spot" aria-hidden="true"></span>
       <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></span>
-      <span class="txt"><span class="name">إكس</span><span class="handle">@aiwithhasan7</span><span class="cnt">0 متابع</span></span>
+      <span class="txt"><span class="name">إكس</span><span class="handle">@aiwithhasan7</span></span>
       <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></span>
     </a>
     <a class="card" style="--i:5;--c:#e8edf6;--ico:#04050a;--ico2:#04050a;--tile:linear-gradient(145deg,#ffffff,#dfe4ec);--glow:rgba(255,255,255,.09);--edge:rgba(255,255,255,.4);--bord:rgba(255,255,255,.11);--spot:rgba(255,255,255,.13);--edgeHi:rgba(255,255,255,.8)" href="https://threads.com/@aiwithhasan7" target="_blank" rel="noopener me" aria-label="ثريدز — @aiwithhasan7">
       <span class="spot" aria-hidden="true"></span>
       <span class="icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></span>
-      <span class="txt"><span class="name">ثريدز</span><span class="handle">@aiwithhasan7</span><span class="cnt">0 متابع</span></span>
+      <span class="txt"><span class="name">ثريدز</span><span class="handle">@aiwithhasan7</span></span>
       <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></span>
     </a>
   </nav>
