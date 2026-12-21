@@ -38,33 +38,45 @@ body{
 .bg{position:fixed;inset:0;z-index:-2;overflow:hidden;background:
   radial-gradient(115% 62% at 50% -8%,#0b1729 0%,#06080f 46%,#04050a 100%);}
 .bg i,.bg u{position:absolute;display:block;border-radius:50%;will-change:transform,opacity}
-.bg .breath{left:50%;top:-46%;width:900px;height:900px;margin-left:-450px;
-  background:radial-gradient(circle at 50% 50%,rgba(37,230,255,.20),rgba(120,60,255,.07) 38%,rgba(255,46,85,.09) 56%,transparent 70%);
-  animation:breathe 11s ease-in-out infinite alternate}
-.bg .b1{width:400px;height:400px;top:-140px;right:-130px;
+.bg .breath{left:50%;top:-46%;width:980px;height:980px;margin-left:-490px;
+  background:radial-gradient(circle at 50% 50%,rgba(37,230,255,.20),rgba(120,60,255,.075) 38%,rgba(255,46,85,.10) 56%,transparent 70%);
+  animation:breathe 8s ease-in-out infinite alternate}
+.bg .b1{width:520px;height:520px;top:-160px;right:-160px;
   background:radial-gradient(circle at 50% 50%,rgba(37,230,255,.34),rgba(37,230,255,.08) 44%,transparent 70%);
-  animation:drift1 15s ease-in-out infinite alternate}
-.bg .b3{width:340px;height:340px;top:-70px;left:-150px;
-  background:radial-gradient(circle at 50% 50%,rgba(255,46,85,.26),rgba(255,46,85,.05) 45%,transparent 70%);
-  animation:drift3 19s ease-in-out infinite alternate}
-.bg .b2{width:380px;height:380px;bottom:-130px;left:-140px;
+  animation:drift1 9s ease-in-out infinite alternate}
+.bg .b3{width:400px;height:400px;top:-90px;left:-160px;
+  background:radial-gradient(circle at 50% 50%,rgba(255,46,85,.27),rgba(255,46,85,.06) 45%,transparent 70%);
+  animation:drift3 7s ease-in-out infinite alternate}
+.bg .b2{width:460px;height:460px;bottom:-150px;left:-160px;
   background:radial-gradient(circle at 50% 50%,rgba(255,46,85,.30),rgba(255,46,85,.06) 45%,transparent 70%);
-  animation:drift2 17s ease-in-out infinite alternate}
-.bg .b4{width:300px;height:300px;bottom:-110px;right:-120px;
-  background:radial-gradient(circle at 50% 50%,rgba(37,230,255,.18),rgba(37,230,255,.04) 45%,transparent 70%);
-  animation:drift1 23s ease-in-out infinite alternate-reverse}
+  animation:drift2 11s ease-in-out infinite alternate}
+.bg .b4{width:420px;height:420px;bottom:-140px;right:-140px;
+  background:radial-gradient(circle at 50% 50%,rgba(37,230,255,.21),rgba(37,230,255,.04) 45%,transparent 70%);
+  animation:drift4 13s ease-in-out infinite alternate}
 .bg .grid{position:absolute;inset:0;border-radius:0;opacity:.45;
   background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
                    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
   background-size:44px 44px;
   -webkit-mask-image:radial-gradient(80% 55% at 50% 22%,#000 0%,transparent 78%);
           mask-image:radial-gradient(80% 55% at 50% 22%,#000 0%,transparent 78%);
-  animation:glowPulse 13s ease-in-out infinite alternate}
-@keyframes breathe{from{transform:translate3d(0,0,0) scale(.9);opacity:.5}to{transform:translate3d(0,40px,0) scale(1.12);opacity:1}}
-@keyframes drift1{from{transform:translate3d(0,0,0) scale(1);opacity:.75}to{transform:translate3d(-30px,30px,0) scale(1.18);opacity:1}}
-@keyframes drift2{from{transform:translate3d(0,0,0) scale(1.06);opacity:1}to{transform:translate3d(34px,-26px,0) scale(.94);opacity:.65}}
-@keyframes drift3{from{transform:translate3d(0,0,0) scale(.96);opacity:.6}to{transform:translate3d(24px,18px,0) scale(1.14);opacity:.95}}
-@keyframes glowPulse{from{opacity:.3}to{opacity:.6}}
+  animation:glowPulse 9s ease-in-out infinite alternate}
+@keyframes breathe{
+  0%{transform:translate3d(0,0,0) scale(.84);opacity:.42}
+  50%{opacity:1}
+  100%{transform:translate3d(0,70px,0) scale(1.18);opacity:.68}}
+@keyframes drift1{
+  0%{transform:translate3d(0,0,0) scale(.9);opacity:.55}
+  100%{transform:translate3d(-190px,120px,0) scale(1.24);opacity:.95}}
+@keyframes drift2{
+  0%{transform:translate3d(0,0,0) scale(1.2);opacity:1}
+  100%{transform:translate3d(200px,-110px,0) scale(.9);opacity:.55}}
+@keyframes drift3{
+  0%{transform:translate3d(0,0,0) scale(.86);opacity:.45}
+  100%{transform:translate3d(170px,110px,0) scale(1.26);opacity:.95}}
+@keyframes drift4{
+  0%{transform:translate3d(0,0,0) scale(1.24);opacity:.9}
+  100%{transform:translate3d(-180px,-120px,0) scale(.92);opacity:.5}}
+@keyframes glowPulse{from{opacity:.25}to{opacity:.6}}
 
 /* ---------- layout ---------- */
 .wrap{max-width:430px;margin:0 auto;padding:22px 18px calc(24px + env(safe-area-inset-bottom));position:relative}
@@ -184,8 +196,16 @@ footer{margin-top:18px;text-align:center;color:var(--dim);font-size:11.5px;lette
 footer b{width:4px;height:4px;background:var(--cyan);border-radius:1px;opacity:.9}
 
 @media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
+  .chip,.avatar,.avatar .ring,.avatar::after,h1,.bio,.rule,.card,footer{animation:none!important}
+  .card,.go{transition:none!important}
   .card{transform:none!important}
+  /* the background light keeps moving, just calmer: it is the page's own light, not a UI effect */
+  .bg .breath{animation-duration:12s!important}
+  .bg .b1{animation-duration:14s!important}
+  .bg .b2{animation-duration:16s!important}
+  .bg .b3{animation-duration:11s!important}
+  .bg .b4{animation-duration:19s!important}
+  .bg .grid{animation-duration:14s!important}
 }
 </style>
 </head>
