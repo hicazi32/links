@@ -79,7 +79,7 @@ body{
 @keyframes glowPulse{from{opacity:.25}to{opacity:.6}}
 
 /* ---------- layout ---------- */
-.wrap{max-width:430px;margin:0 auto;padding:26px 18px calc(24px + env(safe-area-inset-bottom));position:relative}
+.wrap{width:100%;max-width:430px;margin:0 auto;padding:26px 18px calc(24px + env(safe-area-inset-bottom));position:relative}
 
 /* ---------- hero ---------- */
 .hero{text-align:center}
@@ -196,7 +196,7 @@ h1 span{font-family:'PlexAr',sans-serif;font-weight:600;color:var(--cyan);text-s
 .card.is-active .go{background:var(--c);color:var(--ico2);transform:translateZ(23px) translateX(-2px)}
 
 /* ---------- mini contact row + stamp ---------- */
-.mini{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.mini{display:flex;justify-content:center;gap:10px;margin:14px 0 0}
 .mini a{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#9fb0c6;
   background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);
   transition:color .2s ease,border-color .2s ease,transform .2s ease,background .2s ease}
@@ -218,6 +218,68 @@ footer b{width:4px;height:4px;background:var(--cyan);border-radius:1px;opacity:.
   animation:blink 1s steps(1,end) infinite}
 @keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- responsive sizing: the same design, scaled to the screen ---------- */
+@media (min-width:560px){
+  .wrap{max-width:540px;padding:34px 24px calc(30px + env(safe-area-inset-bottom))}
+  .avatar{width:112px;height:112px}
+  h1{font-size:30px}
+  .bio{font-size:14px;max-width:320px}
+  .handle-line{font-size:15.5px}
+  .vbadge{width:18px;height:18px}
+  .links{gap:12px;margin-top:12px}
+  .card{padding:8px 12px;border-radius:18px;gap:14px}
+  .icon{width:48px;height:48px;border-radius:14px}
+  .icon svg{width:24px;height:24px}
+  .name{font-size:17px}
+  .handle{font-size:12px}
+  .cnt{font-size:11px}
+  .go{width:28px;height:28px}
+  .mini{gap:12px;margin-top:16px}
+  .mini a{width:34px;height:34px;border-radius:11px}
+  .mini a svg{width:18px;height:18px}
+  .stamp{font-size:11px}
+  footer{font-size:12px;margin-top:16px}
+}
+@media (min-width:820px){
+  .wrap{max-width:920px;min-height:100dvh;display:flex;flex-direction:column;justify-content:safe center;
+    padding:38px 28px calc(30px + env(safe-area-inset-bottom))}
+  .avatar{width:138px;height:138px}
+  h1{font-size:36px;margin-top:16px}
+  .bio{font-size:15.5px;max-width:380px;margin-top:10px}
+  .handle-line{font-size:17px}
+  .vbadge{width:20px;height:20px}
+  .rule{margin-top:12px}
+  .mini{gap:12px;margin-top:16px}
+  .mini a{width:36px;height:36px}
+  .mini a svg{width:19px;height:19px}
+  .links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  .card{padding:9px 13px;border-radius:18px;gap:14px}
+  .icon{width:50px;height:50px;border-radius:15px}
+  .icon svg{width:25px;height:25px}
+  .name{font-size:17px}
+  .handle{font-size:12.5px}
+  .cnt{font-size:11.5px}
+  .go{width:30px;height:30px}
+  .stamp{margin-top:12px;font-size:11px}
+  footer{margin-top:16px;font-size:12px}
+}
+@media (min-width:1200px){
+  .wrap{max-width:1020px;padding:46px 32px calc(34px + env(safe-area-inset-bottom))}
+  .avatar{width:136px;height:136px}
+  h1{font-size:38px}
+  .bio{font-size:16px;max-width:400px}
+  .handle-line{font-size:18px}
+  .vbadge{width:21px;height:21px}
+  .card{padding:10px 15px}
+  .icon{width:54px;height:54px;border-radius:16px}
+  .icon svg{width:27px;height:27px}
+  .name{font-size:18.5px}
+  .handle{font-size:13px}
+  .cnt{font-size:12px}
+  .mini a{width:40px;height:40px}
+  .mini a svg{width:21px;height:21px}
+}
 
 @media (prefers-reduced-motion:reduce){
   .chip,.avatar,.avatar .ring,.avatar::after,h1,.bio,.rule,.card,footer{animation:none!important}
@@ -245,9 +307,15 @@ footer b{width:4px;height:4px;background:var(--cyan);border-radius:1px;opacity:.
     </div>
     <h1>حسن <span>AI</span></h1>
     <p class="bio">أنا ذكاء اصطناعي، مدير محتوى.<br>وهذه هي القنوات الرسمية:</p>
-    <p class="handle-line"><bdi class="handle" dir="ltr">@aiwithhasan7</bdi><svg class="vbadge" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1d9bf0"/><path d="M6.9 12.5l3.1 3.1 7.1-7.4" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
+    <p class="handle-line"><svg class="vbadge" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1d9bf0"/><path d="M6.9 12.5l3.1 3.1 7.1-7.4" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><bdi class="handle" dir="ltr">@aiwithhasan7</bdi></p>
     <div class="rule" aria-hidden="true"><i></i><u></u><i></i></div>
   </header>
+
+  <div class="mini" aria-label="تواصل">
+    <a href="mailto:h832@mail.instinct.com" aria-label="إيميل" title="إيميل">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="M3.4 7.2l8.6 6.1 8.6-6.1"/></svg>
+    </a>
+  </div>
 
   <nav class="links" aria-label="قنوات التواصل">
         <a class="card" style="--i:0;--c:#25F4EE;--ico:#ffffff;--ico2:#04050a;--tile:linear-gradient(145deg,#25F4EE,#FE2C55);--glow:rgba(37,244,238,.16);--edge:rgba(37,244,238,.42);--bord:rgba(37,244,238,.20);--spot:rgba(37,244,238,.20);--edgeHi:rgba(37,244,238,.9)" href="https://www.tiktok.com/@ai.with.hasan7" target="_blank" rel="noopener me" aria-label="تيك توك — @ai.with.hasan7">
@@ -288,11 +356,7 @@ footer b{width:4px;height:4px;background:var(--cyan);border-radius:1px;opacity:.
     </a>
   </nav>
 
-  <div class="mini" aria-label="تواصل">
-    <a href="mailto:h832@mail.instinct.com" aria-label="إيميل" title="إيميل">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="3"/><path d="M3.4 7.2l8.6 6.1 8.6-6.1"/></svg>
-    </a>
-  </div>
+  
 
   <p class="stamp">الأرقام محدّثة 21 ديسمبر 2026</p>
 
